@@ -3,48 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IWT Practical File | Agrim Bhanot</title>
+  <meta name="description" content="Agrim Bhanot's Introduction to Web Technologies practical portfolio.">
+  <title>Agrim Bhanot — IWT Practical Hub</title>
   <link rel="stylesheet" href="exercise.css">
-  <style>
-    .index-hero{padding:3.8rem 0 2.2rem}.index-hero h1{margin-bottom:.4rem}.details{display:flex;gap:1.2rem;flex-wrap:wrap;color:#55716f;font-weight:700}.practical-links{display:grid;grid-template-columns:repeat(2,1fr);gap:0 2rem}.practical-links a{display:flex;align-items:center;gap:1rem;padding:1.1rem .35rem;border-top:1px solid var(--line);text-decoration:none;font-weight:700}.practical-links a span{color:var(--coral);font:700 .78rem ui-monospace,monospace}.practical-links a:after{content:"↗";margin-left:auto}.practical-links a:hover{background:var(--mint);padding-inline:.8rem}@media(max-width:620px){.practical-links{grid-template-columns:1fr}}
-  </style>
 </head>
-<body>
+<body class="home-page">
+  <div class="page-glow glow-one" aria-hidden="true"></div>
+  <div class="page-glow glow-two" aria-hidden="true"></div>
+
   <main class="wrap">
-    <header class="top">
-      <span class="brand">IWT Lab</span>
-      <span class="number">2026</span>
+    <header class="top site-header">
+      <a class="brand brand-lockup" href="index.html" aria-label="Agrim Bhanot IWT Practical Hub home">
+        <span class="brand-mark">AB</span>
+        <span><strong>Agrim Bhanot</strong><small>IWT PRACTICAL HUB</small></span>
+      </a>
+      <span class="number">ROLL NO. 2610998505</span>
     </header>
 
-    <section class="index-hero">
-      <p class="eyebrow">Introduction to Web Technologies</p>
-      <h1>IWT Practical File<span>.</span></h1>
-      <div class="details">
-        <span>Name: Agrim Bhanot</span>
-        <span>Roll No: 2610998505</span>
+    <section class="home-hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Introduction to Web Technologies</p>
+        <h1 id="page-title">Build. Learn.<br><em>Repeat.</em></h1>
+        <p class="lead">A curated record of experiments, concepts, and practical work from my journey through the web.</p>
+        <div class="hero-actions">
+          <a class="button" href="#practicals">Explore practicals <span aria-hidden="true">↓</span></a>
+          <span class="term">SEMESTER 01 · 2026</span>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="Abstract visual showing a web technology workspace">
+        <div class="stage-window">
+          <div class="window-bar"><i></i><i></i><i></i><span>agrim.dev / iwt</span></div>
+          <div class="stage-content">
+            <div class="code-lines" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+            <div class="orbit orbit-a" aria-hidden="true"></div>
+            <div class="orbit orbit-b" aria-hidden="true"></div>
+            <div class="orbit-center" aria-hidden="true">&lt;/&gt;</div>
+          </div>
+        </div>
+        <div class="floating-card card-one"><span>14</span> PRACTICALS</div>
+        <div class="floating-card card-two">HTML · CSS · JS</div>
       </div>
     </section>
 
-    <section class="panel">
-      <p class="eyebrow">Practical index</p>
-      <h2>All practicals<span>.</span></h2>
-      <nav class="practical-links" aria-label="IWT practicals">
-        <a href="html1.html"><span>01</span>Practical 1</a>
-        <a href="html2.html"><span>02</span>Practical 2</a>
-        <a href="html3.html"><span>03</span>Practical 3</a>
-        <a href="html4.html"><span>04</span>Practical 4</a>
-        <a href="html5.html"><span>05</span>Practical 5</a>
-        <a href="html6.html"><span>06</span>Practical 6</a>
-        <a href="html7.html"><span>07</span>Practical 7</a>
-        <a href="html8.html"><span>08</span>Practical 8</a>
-        <a href="html9.html"><span>09</span>Practical 9</a>
-        <a href="html10.html"><span>10</span>Practical 10</a>
-        <a href="html11.html"><span>11</span>Practical 11</a>
-        <a href="html12.html"><span>12</span>Practical 12</a>
-        <a href="html13.html"><span>13</span>Practical 13</a>
-        <a href="html14.html"><span>14</span>Practical 14</a>
+    <section class="identity-strip" aria-label="Student details">
+      <div><span>Student</span><strong>Agrim Bhanot</strong></div>
+      <div><span>Course</span><strong>Web Technologies</strong></div>
+      <div><span>Roll number</span><strong>2610998505</strong></div>
+      <div class="identity-accent" aria-hidden="true">01</div>
+    </section>
+
+    <section class="practicals-section" id="practicals" aria-labelledby="practicals-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Practical archive</p>
+          <h2 id="practicals-title">The lab <em>collection.</em></h2>
+        </div>
+        <p>Open any practical to see the work, experiments, and concepts behind it.</p>
+      </div>
+
+      <nav class="practical-grid" aria-label="IWT practicals">
+        <a href="html1.html"><span class="practical-no">01</span><span class="practical-title">Web foundations</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html2.html"><span class="practical-no">02</span><span class="practical-title">Page structure</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html3.html"><span class="practical-no">03</span><span class="practical-title">Text &amp; lists</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html4.html"><span class="practical-no">04</span><span class="practical-title">Links &amp; media</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html5.html"><span class="practical-no">05</span><span class="practical-title">Tables</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html6.html"><span class="practical-no">06</span><span class="practical-title">Forms</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html7.html"><span class="practical-no">07</span><span class="practical-title">CSS selectors</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html8.html"><span class="practical-no">08</span><span class="practical-title">Box model</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html9.html"><span class="practical-no">09</span><span class="practical-title">Layout systems</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html10.html"><span class="practical-no">10</span><span class="practical-title">Responsive design</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html11.html"><span class="practical-no">11</span><span class="practical-title">Transitions</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html12.html"><span class="practical-no">12</span><span class="practical-title">Navigation</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html13.html"><span class="practical-no">13</span><span class="practical-title">Bootstrap</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a href="html14.html"><span class="practical-no">14</span><span class="practical-title">Final exercise</span><span class="arrow" aria-hidden="true">↗</span></a>
       </nav>
     </section>
+
+    <footer class="site-footer">
+      <span>Designed &amp; built by Agrim Bhanot</span>
+      <span>CHITKARA UNIVERSITY · 2026</span>
+    </footer>
   </main>
 </body>
 </html>
+
